@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "streamlit-number-controller"
+version = "0.1.0"
+description = "A compact plus/minus number controller for Streamlit apps."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "Kentaro" },
+]
+keywords = ["streamlit", "component", "number-input", "counter", "controller"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Web Environment",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: User Interfaces",
+]
+dependencies = [
+  "streamlit>=1.50",
+]
+
+[project.urls]
+Homepage = "https://github.com/KentaroAOKI/streamlit-number-controller"
+Repository = "https://github.com/KentaroAOKI/streamlit-number-controller"
+Issues = "https://github.com/KentaroAOKI/streamlit-number-controller/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["streamlit_number_controller"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/streamlit_number_controller",
+  "/README.md",
+  "/LICENSE",
+  "/pyproject.toml",
+]
+exclude = [
+  "/.gitignore",
+]
